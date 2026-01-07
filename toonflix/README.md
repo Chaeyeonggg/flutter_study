@@ -1,6 +1,6 @@
 # toonflix
 
-A new Flutter project.
+영화 앱
 
 ## Getting Started
 
